@@ -1,0 +1,8 @@
+* text=auto
+*.md eol=lf
+*.py eol=lf
+*.js eol=lf
+*.html eol=lf
+*.bat eol=crlf
+*.vue text eol=lf
+*.json text eol=lf

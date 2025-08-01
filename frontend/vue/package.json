@@ -1,0 +1,27 @@
+{
+  "name": "risk-management-vue",
+  "version": "1.0.0",
+  "description": "航天风险管理系统 - Vue前端",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --port 5173 --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite --port 3001 --host 0.0.0.0",
+    "start": "vite --port 5173 --host 0.0.0.0",
+    "serve:5173": "vite --port 5173 --host 0.0.0.0",
+    "serve:3000": "vite --port 3000 --host 0.0.0.0"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "axios": "^1.4.0",
+    "element-plus": "^2.3.8",
+    "echarts": "^5.4.3",
+    "vue-echarts": "^6.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.4.5"
+  }
+}

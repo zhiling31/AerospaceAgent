@@ -1,0 +1,764 @@
+[
+  {
+    "title": "根据用户要求的三项系统修改，现已全部完成：",
+    "content": "根据用户要求的三项系统修改，现已全部完成：",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Vue.js 3 前端**: 完整实现，包含所有功能模块",
+    "content": "- **Vue.js 3 前端**: 完整实现，包含所有功能模块",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **React 18 前端**: 完整实现，包含所有功能模块",
+    "content": "- **React 18 前端**: 完整实现，包含所有功能模块",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **FastAPI 后端**: 新增API服务支持前端",
+    "content": "- **FastAPI 后端**: 新增API服务支持前端",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **保留Streamlit**: 原有Streamlit应用继续可用",
+    "content": "- **保留Streamlit**: 原有Streamlit应用继续可用",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **UnboundLocalError修复**: 移除重复的`import os`语句",
+    "content": "- **UnboundLocalError修复**: 移除重复的`import os`语句",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **变量作用域问题**: 修复文件导入功能中的变量引用错误",
+    "content": "- **变量作用域问题**: 修复文件导入功能中的变量引用错误",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **代码清理**: 移除重复的`_rebuild_vector_index`方法定义",
+    "content": "- **代码清理**: 移除重复的`_rebuild_vector_index`方法定义",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Streamlit版本**: 主界面右侧显示火箭图片",
+    "content": "- **Streamlit版本**: 主界面右侧显示火箭图片",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Vue版本**: 侧边栏和主页面都显示火箭图片",
+    "content": "- **Vue版本**: 侧边栏和主页面都显示火箭图片",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **React版本**: 侧边栏和主页面都显示火箭图片",
+    "content": "- **React版本**: 侧边栏和主页面都显示火箭图片",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "现在系统支持四种运行方式：",
+    "content": "现在系统支持四种运行方式：",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "航天风险管理系统",
+    "content": "航天风险管理系统",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── Streamlit前端 (原有) - 端口 8501",
+    "content": "├── Streamlit前端 (原有) - 端口 8501",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── Vue.js前端 (新增) - 端口 3000",
+    "content": "├── Vue.js前端 (新增) - 端口 3000",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── React前端 (新增) - 端口 3001",
+    "content": "├── React前端 (新增) - 端口 3001",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "└── FastAPI后端 (新增) - 端口 8000",
+    "content": "└── FastAPI后端 (新增) - 端口 8000",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "demo_risk/",
+    "content": "demo_risk/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── app.py                          # Streamlit应用 ...",
+    "content": "├── app.py                          # Streamlit应用 (已修复)",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── backend/",
+    "content": "├── backend/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   └── main.py                     # FastAPI后端API",
+    "content": "│   └── main.py                     # FastAPI后端API",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── frontend/",
+    "content": "├── frontend/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   ├── vue/                        # Vue.js 3前端",
+    "content": "│   ├── vue/                        # Vue.js 3前端",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   ├── package.json",
+    "content": "│   │   ├── package.json",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   ├── vite.config.js",
+    "content": "│   │   ├── vite.config.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   ├── index.html",
+    "content": "│   │   ├── index.html",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   ├── src/",
+    "content": "│   │   ├── src/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │   ├── main.js",
+    "content": "│   │   │   ├── main.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │   ├── App.vue",
+    "content": "│   │   │   ├── App.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │   ├── utils/api.js",
+    "content": "│   │   │   ├── utils/api.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │   └── components/",
+    "content": "│   │   │   └── components/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── Overview.vue",
+    "content": "│   │   │       ├── Overview.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── RiskIdentification.vue",
+    "content": "│   │   │       ├── RiskIdentification.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── RiskAssessment.vue",
+    "content": "│   │   │       ├── RiskAssessment.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── RiskResponse.vue",
+    "content": "│   │   │       ├── RiskResponse.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── FileImport.vue",
+    "content": "│   │   │       ├── FileImport.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       ├── ReportGeneration.vue",
+    "content": "│   │   │       ├── ReportGeneration.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   │       └── Visualization.vue",
+    "content": "│   │   │       └── Visualization.vue",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   │   └── vite.config.js",
+    "content": "│   │   └── vite.config.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│   └── react/                      # React 18前端",
+    "content": "│   └── react/                      # React 18前端",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       ├── package.json",
+    "content": "│       ├── package.json",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       ├── vite.config.js",
+    "content": "│       ├── vite.config.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       ├── index.html",
+    "content": "│       ├── index.html",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       ├── src/",
+    "content": "│       ├── src/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │   ├── main.jsx",
+    "content": "│       │   ├── main.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │   ├── App.jsx",
+    "content": "│       │   ├── App.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │   ├── index.css",
+    "content": "│       │   ├── index.css",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │   ├── utils/api.js",
+    "content": "│       │   ├── utils/api.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │   └── components/",
+    "content": "│       │   └── components/",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── Overview.jsx",
+    "content": "│       │       ├── Overview.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── RiskIdentification.jsx",
+    "content": "│       │       ├── RiskIdentification.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── RiskAssessment.jsx",
+    "content": "│       │       ├── RiskAssessment.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── RiskResponse.jsx",
+    "content": "│       │       ├── RiskResponse.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── FileImport.jsx",
+    "content": "│       │       ├── FileImport.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       ├── ReportGeneration.jsx",
+    "content": "│       │       ├── ReportGeneration.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       │       └── Visualization.jsx",
+    "content": "│       │       └── Visualization.jsx",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "│       └── vite.config.js",
+    "content": "│       └── vite.config.js",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── start_all.bat                   # 总启动脚本",
+    "content": "├── start_all.bat                   # 总启动脚本",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── start_vue.bat                   # Vue启动脚本",
+    "content": "├── start_vue.bat                   # Vue启动脚本",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── start_react.bat                 # React启动脚本",
+    "content": "├── start_react.bat                 # React启动脚本",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── start_backend.bat               # 后端启动脚本",
+    "content": "├── start_backend.bat               # 后端启动脚本",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "├── check_system.py                 # 系统完整性检查",
+    "content": "├── check_system.py                 # 系统完整性检查",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "└── README_新框架.md                # 新框架说明文档",
+    "content": "└── README_新框架.md                # 新框架说明文档",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```bash",
+    "content": "```bash",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "start_all.bat",
+    "content": "start_all.bat",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```bash",
+    "content": "```bash",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "start_backend.bat",
+    "content": "start_backend.bat",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "start_vue.bat",
+    "content": "start_vue.bat",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "start_react.bat",
+    "content": "start_react.bat",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "streamlit run app.py",
+    "content": "streamlit run app.py",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **FastAPI后端**: http://localhost:8000",
+    "content": "- **FastAPI后端**: http://localhost:8000",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Vue.js前端**: http://localhost:3000",
+    "content": "- **Vue.js前端**: http://localhost:3000",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **React前端**: http://localhost:3001",
+    "content": "- **React前端**: http://localhost:3001",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Streamlit前端**: http://localhost:8501",
+    "content": "- **Streamlit前端**: http://localhost:8501",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Vue.js 3**: Composition API + Element Plus + E...",
+    "content": "- **Vue.js 3**: Composition API + Element Plus + ECharts",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **React 18**: Hooks + Ant Design + ECharts React",
+    "content": "- **React 18**: Hooks + Ant Design + ECharts React",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Streamlit**: 原有Python Web框架 (保留)",
+    "content": "- **Streamlit**: 原有Python Web框架 (保留)",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **FastAPI**: 高性能异步API框架",
+    "content": "- **FastAPI**: 高性能异步API框架",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **原有AI引擎**: 完整集成所有风险管理模块",
+    "content": "- **原有AI引擎**: 完整集成所有风险管理模块",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Vite**: Vue和React项目构建",
+    "content": "- **Vite**: Vue和React项目构建",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- **Node.js**: 前端开发环境",
+    "content": "- **Node.js**: 前端开发环境",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "所有前端都包含完整的六大功能模块：",
+    "content": "所有前端都包含完整的六大功能模块：",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "1. **系统概览** - 风险统计和关键指标",
+    "content": "1. **系统概览** - 风险统计和关键指标",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "2. **风险识别** - 智能风险识别分析",
+    "content": "2. **风险识别** - 智能风险识别分析",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "3. **风险评估** - MCP工具风险评估",
+    "content": "3. **风险评估** - MCP工具风险评估",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "4. **风险应对** - 风险应对建议生成",
+    "content": "4. **风险应对** - 风险应对建议生成",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "5. **文件导入** - 支持.md和.txt文件",
+    "content": "5. **文件导入** - 支持.md和.txt文件",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "6. **报告生成** - 多种格式风险报告",
+    "content": "6. **报告生成** - 多种格式风险报告",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "7. **可视化分析** - 交互式图表分析",
+    "content": "7. **可视化分析** - 交互式图表分析",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```python",
+    "content": "```python",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "import os  # 顶部导入",
+    "content": "import os  # 顶部导入",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "...",
+    "content": "...",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "import os  # 重复导入 (第1841行) - 已删除",
+    "content": "import os  # 重复导入 (第1841行) - 已删除",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "import os  # 只保留顶部导入",
+    "content": "import os  # 只保留顶部导入",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```python",
+    "content": "```python",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 所有前端都正确显示根目录下的Rocket.png图片",
+    "content": "- 所有前端都正确显示根目录下的Rocket.png图片",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 包含错误处理和占位符机制",
+    "content": "- 包含错误处理和占位符机制",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "运行系统完整性检查：",
+    "content": "运行系统完整性检查：",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```bash",
+    "content": "```bash",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "python check_system.py",
+    "content": "python check_system.py",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "```",
+    "content": "```",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "1. **启动顺序**: 建议先启动FastAPI后端，再启动前端",
+    "content": "1. **启动顺序**: 建议先启动FastAPI后端，再启动前端",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "2. **端口冲突**: 确保各端口未被占用",
+    "content": "2. **端口冲突**: 确保各端口未被占用",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "3. **依赖安装**: 前端需要运行`npm install`安装依赖",
+    "content": "3. **依赖安装**: 前端需要运行`npm install`安装依赖",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "4. **Python环境**: 确保已安装所需Python包",
+    "content": "4. **Python环境**: 确保已安装所需Python包",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "5. **图片文件**: Rocket.png需要在根目录下",
+    "content": "5. **图片文件**: Rocket.png需要在根目录下",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "✅ **所有要求已完成**:",
+    "content": "✅ **所有要求已完成**:",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- Web框架成功替换为Vue + React",
+    "content": "- Web框架成功替换为Vue + React",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 文件导入错误已修复",
+    "content": "- 文件导入错误已修复",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- Rocket.png图片正确显示",
+    "content": "- Rocket.png图片正确显示",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "✅ **系统功能完整**:",
+    "content": "✅ **系统功能完整**:",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 四种前端可同时运行",
+    "content": "- 四种前端可同时运行",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 所有功能模块正常工作",
+    "content": "- 所有功能模块正常工作",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- API接口完整对接",
+    "content": "- API接口完整对接",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "✅ **代码质量优化**:",
+    "content": "✅ **代码质量优化**:",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 移除重复代码",
+    "content": "- 移除重复代码",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 修复变量作用域问题",
+    "content": "- 修复变量作用域问题",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "- 添加错误处理机制",
+    "content": "- 添加错误处理机制",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  },
+  {
+    "title": "系统现已完全满足用户需求，可以正常使用！🚀",
+    "content": "系统现已完全满足用户需求，可以正常使用！🚀",
+    "category": "其他",
+    "source": "系统完成总结.md"
+  }
+]

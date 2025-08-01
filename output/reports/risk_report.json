@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "title": "航天质量风险管理综合报告",
+    "generated_time": "2025-07-30T17:34:46.481216",
+    "total_risks": 0,
+    "categories": [
+      "火箭总体技术风险",
+      "箭体结构风险",
+      "控制系统风险",
+      "典型单机产品风险",
+      "元器件风险"
+    ]
+  },
+  "summary": {
+    "total_risks": 0,
+    "risk_level_distribution": {
+      "low": 0,
+      "medium": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "category_distribution": {
+      "火箭总体技术风险": 0,
+      "箭体结构风险": 0,
+      "控制系统风险": 0,
+      "典型单机产品风险": 0,
+      "元器件风险": 0
+    },
+    "priority_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "top_risks": []
+  },
+  "categories": {},
+  "risk_matrix": {
+    "config": {
+      "probability_levels": {
+        "a": {
+          "name": "极少",
+          "value": 1,
+          "description": "几乎不可能发生"
+        },
+        "b": {
+          "name": "很少",
+          "value": 2,
+          "description": "不太可能发生"
+        },
+        "c": {
+          "name": "偶尔",
+          "value": 3,
+          "description": "可能发生"
+        },
+        "d": {
+          "name": "可能",
+          "value": 4,
+          "description": "很可能发生"
+        },
+        "e": {
+          "name": "频繁",
+          "value": 5,
+          "description": "几乎肯定发生"
+        }
+      },
+      "severity_levels": {
+        "A": {
+          "name": "轻微",
+          "value": 1,
+          "description": "轻微影响"
+        },
+        "B": {
+          "name": "较小",
+          "value": 2,
+          "description": "较小影响"
+        },
+        "C": {
+          "name": "中等",
+          "value": 3,
+          "description": "中等影响"
+        },
+        "D": {
+          "name": "严重",
+          "value": 4,
+          "description": "严重影响"
+        },
+        "E": {
+          "name": "灾难性",
+          "value": 5,
+          "description": "灾难性影响"
+        }
+      },
+      "risk_levels": {
+        "low": {
+          "color": "green",
+          "range": [
+            1,
+            6
+          ]
+        },
+        "medium": {
+          "color": "yellow",
+          "range": [
+            7,
+            12
+          ]
+        },
+        "high": {
+          "color": "orange",
+          "range": [
+            13,
+            18
+          ]
+        },
+        "critical": {
+          "color": "red",
+          "range": [
+            19,
+            25
+          ]
+        }
+      }
+    },
+    "risk_distribution": {}
+  },
+  "recommendations": [
+    "建议建立定期风险评估机制",
+    "加强风险监控和预警系统",
+    "完善风险应对预案和流程",
+    "提高风险管理人员专业能力"
+  ]
+}
