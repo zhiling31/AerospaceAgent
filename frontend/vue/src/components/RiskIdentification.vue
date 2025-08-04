@@ -93,7 +93,7 @@ export default {
         result.value = response.data
       } catch (error) {
         console.error('风险识别失败:', error)
-        const errorMsg = error.response?.data?.message || error.message || '请求失败'
+        const errorMsg = error.response?.data?.detail || error.message || '请求失败'
         ElMessage.error(`风险识别失败: ${errorMsg}`)
       } finally {
         loading.value = false

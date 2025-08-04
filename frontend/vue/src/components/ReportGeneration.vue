@@ -45,6 +45,14 @@
     <el-card class="report-card" v-if="reportContent">
       <template #header>
         <span>📑 生成报告内容</span>
+        <el-button 
+        type="primary" 
+        size="small"
+        @click="handleDownloadReport"
+        style="margin-left: 20px;"
+      >
+        ⬇️ 下载报告
+      </el-button>
       </template>
       
       <div class="report-content">
@@ -148,13 +156,78 @@ export default {
         // reportContent.value = null // 清空之前的结果
       }
     }
+    const handleDownloadReport = () => {
+      if (!reportContent.value) return
+      
+      try {
+        // 创建HTML内容
+        let htmlContent = `
+          <html>
+            <head>
+              <meta charset="UTF-8">
+              <title>${reportContent.value.title}</title>
+              <style>
+                body { font-family: Arial, sans-serif; margin: 2cm; }
+                h1 { color: #2c3e50; }
+                .meta { color: #7f8c8d; margin-bottom: 20px; }
+                h2 { color: #3498db; margin-top: 30px; }
+                p { line-height: 1.6; }
+              </style>
+            </head>
+            <body>
+              <h1>${reportContent.value.title}</h1>
+              <div class="meta">
+                <p>报告类型: ${reportContent.value.reportType}</p>
+                ${reportContent.value.dateRange ? 
+                  `<p>时间范围: ${formatDate(reportContent.value.dateRange[0])} 至 ${formatDate(reportContent.value.dateRange[1])}</p>` : ''}
+              </div>
+        `
 
+        // 添加报告内容
+        reportContent.value.sections.forEach(section => {
+          htmlContent += `
+            <h2>${section.title}</h2>
+            ${section.content.map(item => `<p>${item}</p>`).join('')}
+          `
+        })
+
+        htmlContent += `
+            </body>
+          </html>
+        `
+
+        // 创建Blob对象
+        const blob = new Blob([htmlContent], { type: 'application/msword' })
+        
+        // 创建下载链接
+        const url = URL.createObjectURL(blob)
+        const link = document.createElement('a')
+        link.href = url
+        link.download = `风险报告_${new Date().toISOString().slice(0,10)}.doc`
+        
+        // 触发下载
+        document.body.appendChild(link)
+        link.click()
+        
+        // 清理
+        setTimeout(() => {
+          document.body.removeChild(link)
+          URL.revokeObjectURL(url)
+        }, 100)
+        
+        ElMessage.success('Word报告下载已开始')
+      } catch (error) {
+        console.error('下载报告失败:', error)
+        ElMessage.error('下载Word报告失败: ' + error.message)
+      }
+    }
     return {
       generating,
       reportConfig,
       reportContent,
       formatDate,
-      handleGenerateReport
+      handleGenerateReport,
+      handleDownloadReport
     }
   }
 }

@@ -115,6 +115,21 @@ async def root():
 async def get_overview():
     """获取系统概览数据"""
     try:
+        # mock
+        return {
+            "total_risks": 70,
+            "high_risks": 15,
+            "categories": 6,
+            "assessments": 500,
+            "risk_distribution": [
+                { "value": 8, "name": "低风险" },
+                { "value": 23, "name": "中风险" },
+                { "value": 22, "name": "高风险" },
+                { "value": 15, "name": "极高风险" }
+            ],
+            "category_names": ["推进系统", "控制系统", "结构系统", "电力系统", "热控系统", "其他"],
+            "category_counts": [14, 13, 118, 98, 87, 128]
+        }
         if not engines['preprocessor'] or not engines['preprocessor'].processed_data:
             raise HTTPException(status_code=500, detail="数据未加载")
         
@@ -172,16 +187,13 @@ async def get_risks(category: Optional[str] = None, limit: int = 100):
         logger.error(f"获取风险列表失败: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
-from pydantic import BaseModel
 
-class RiskRequest(BaseModel):
-    text: str  # 字段名必须匹配前端的 "text"
 
 @app.post("/identify")
-async def identify_risks(uerInput: RiskRequest):
+async def identify_risks(uerInput: dict):
     """风险识别分析"""
     try:
-        user_input = uerInput.text
+        user_input = uerInput['text']
         if not engines['identification']:
             raise HTTPException(status_code=500, detail="风险识别引擎未初始化")
         
@@ -231,14 +243,13 @@ async def assess_risk(params: AssessmentParams):
         logger.error(f"风险评估失败: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
-class RiskDescription(BaseModel):
-    text: str  # 字段名必须匹配前端的 "text"
+
 
 @app.post("/response")
-async def get_risk_response(user_input: RiskDescription):
+async def get_risk_response(user_input: dict):
     """获取风险应对建议"""
     try:
-        risk_description = user_input.text
+        risk_description = user_input["text"]
         if not engines['response']:
             raise HTTPException(status_code=500, detail="风险应对引擎未初始化")
         # recommendations格式是list，如["建议1", "建议2"]
@@ -300,24 +311,13 @@ async def upload_file(file: UploadFile = File(...)):
 
 
 
-class ReportContent(BaseModel):
-    reportType: str
-    startDate:str
-    endDate:str
-
-
 @app.post("/reports")
-async def generate_report(user_input: ReportContent):
+async def generate_report(user_input: dict):
     """生成报告"""
     try:
-        print(user_input)
-        reportType = user_input.reportType
-        startDate = user_input.startDate
-        endDate = user_input.endDate
-        # if not engines['response']:
-        #     raise HTTPException(status_code=500, detail="风险应对引擎未初始化")
-        # # recommendations格式是list，如["建议1", "建议2"]
-        # recommendations = engines['response'].get_recommendations(risk_description)
+        reportType = user_input["reportType"]
+        startDate = user_input["startDate"]
+        endDate = user_input["endDate"]
         # mock数据
         mock = {
             "title": "综合风险评估报告结果测试",
@@ -345,6 +345,70 @@ async def generate_report(user_input: ReportContent):
         
     except Exception as e:
         logger.error(f"生成报告失败: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.get("/visualization/stats")
+async def get_visualization_stats():
+    """获取可视化统计信息"""
+    try:
+        # mock
+        return {
+            "total": 7080,
+            "highRisk": 1560,
+            "categories": 60,
+            "assessed": 5420,
+            "status": "success"
+        }
+    except Exception as e:
+        logger.error(f"获取统计信息失败: {e}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+@app.post("/visualization/chart")
+async def get_visualization_chart(data: dict):
+    """获取图表数据"""
+    try:
+        chart_type = data.get("chartType", "pie")
+        data_type = data.get("dataType", "risk_level")
+        # mock
+        if chart_type == "pie":
+            return {
+                "pieData": [
+                    {"value": 890, "name": "低风险", "itemStyle": {"color": "#52c41a"}},
+                    {"value": 2340, "name": "中风险", "itemStyle": {"color": "#faad14"}},
+                    {"value": 2290, "name": "高风险", "itemStyle": {"color": "#ff4d4f"}},
+                    {"value": 1560, "name": "极高风险", "itemStyle": {"color": "#8c8c8c"}}
+                ],
+                "status": "success"
+            }
+        elif chart_type == "bar":
+            return {
+                "barData": {
+                    "xAxis": ["推进系统", "控制系统", "结构系统", "电力系统", "热控系统", "其他"],
+                    "series": [1450, 1320, 118, 98, 87, 128]
+                },
+                "status": "success"
+            }
+        elif chart_type == "line":
+            return {
+                "lineData": {
+                    "xAxis": ["1月", "2月", "3月", "4月", "5月", "6月"],
+                    "series": [
+                        {"name": "新增风险", "data": [120, 190, 15, 23, 18, 21]},
+                        {"name": "已缓解风险", "data": [80, 140, 12, 18, 16, 19]}
+                    ]
+                },
+                "status": "success"
+            }
+        else:
+            return {
+                "pieData": [],
+                "status": "error",
+                "message": "不支持的图表类型"
+            }
+            
+    except Exception as e:
+        logger.error(f"获取图表数据失败: {e}")
         raise HTTPException(status_code=500, detail=str(e))
 
 if __name__ == "__main__":

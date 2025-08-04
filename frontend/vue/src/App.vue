@@ -54,13 +54,13 @@
         
         <el-main style="padding: 20px; background-color: #f5f5f5; position: relative;">
           <!-- 右侧放大的火箭图片 -->
-          <div style="position: fixed; top: 80px; right: 30px; z-index: 1000;">
+          <!-- <div style="position: fixed; top: 80px; right: 30px; z-index: 1000;">
             <img
               src="http://localhost:8001/static/Rocket.png"
               alt="航天风险管理系统"
               style="width: 200px; height: 200px; opacity: 0.8; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"
             />
-          </div>
+          </div> -->
 
           <router-view />
         </el-main>

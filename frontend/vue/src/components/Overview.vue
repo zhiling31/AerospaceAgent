@@ -32,7 +32,7 @@
             @click="$router.push('/identification')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">🔍</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">🔍</div>
               <div>风险识别</div>
             </div>
           </el-button>
@@ -46,7 +46,7 @@
             @click="$router.push('/assessment')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">⚖️</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">⚖️</div>
               <div>风险评估</div>
             </div>
           </el-button>
@@ -60,7 +60,7 @@
             @click="$router.push('/response')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">🛡️</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">🛡️</div>
               <div>风险应对</div>
             </div>
           </el-button>
@@ -74,7 +74,7 @@
             @click="$router.push('/import')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">📁</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">📁</div>
               <div>文件导入</div>
             </div>
           </el-button>
@@ -88,7 +88,7 @@
             @click="$router.push('/reports')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">📋</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">📋</div>
               <div>报告生成</div>
             </div>
           </el-button>
@@ -102,7 +102,7 @@
             @click="$router.push('/visualization')"
           >
             <div style="text-align: center;">
-              <div style="font-size: 24px;">📈</div>
+              <div style="font-size: 24px;margin-bottom: 8px;">📈</div>
               <div>可视化分析</div>
             </div>
           </el-button>
@@ -197,11 +197,11 @@
             </div>
 
             <div class="quick-actions" style="margin-top: 20px;">
-              <el-button type="primary" @click="refreshData" :loading="loading" style="width: 100%; margin-bottom: 10px;">
+              <el-button type="primary" @click="refreshData" :loading="loading" style="width: 100%; margin-bottom: 10px; height: 40px;">
                 🔄 刷新数据
               </el-button>
 
-              <el-button type="success" @click="$router.push('/import')" style="width: 100%;">
+              <el-button type="success" @click="$router.push('/import')" style="width: 100%; height: 40px;display: flex; justify-content: center;">
                 📁 导入文件
               </el-button>
             </div>
@@ -254,20 +254,19 @@ export default {
         const response = await api.get('/overview')
         const data = response.data
         
-        stats.totalRisks = data.total_risks || 708
-        stats.highRisks = data.high_risks || 156
-        stats.categories = data.categories || 6
-        stats.assessments = data.assessments || 542
+        stats.totalRisks = data.total_risks || 0
+        stats.highRisks = data.high_risks || 0
+        stats.categories = data.categories || 0
+        stats.assessments = data.assessments || 0
         
         await nextTick()
         initCharts(data)
       } catch (error) {
         console.error('加载数据失败:', error)
-        // 使用模拟数据
-        stats.totalRisks = 708
-        stats.highRisks = 156
-        stats.categories = 6
-        stats.assessments = 542
+        stats.totalRisks = 0
+        stats.highRisks = 0
+        stats.categories = 0
+        stats.assessments = 0
         
         await nextTick()
         initCharts()
@@ -286,11 +285,11 @@ export default {
           series: [{
             type: 'pie',
             radius: '60%',
-            data: [
-              { value: 89, name: '低风险', itemStyle: { color: '#67C23A' } },
-              { value: 234, name: '中风险', itemStyle: { color: '#E6A23C' } },
-              { value: 229, name: '高风险', itemStyle: { color: '#F56C6C' } },
-              { value: 156, name: '极高风险', itemStyle: { color: '#909399' } }
+            data: data?.risk_distribution || [
+              { value: 0, name: '低风险', itemStyle: { color: '#67C23A' } },
+              { value: 0, name: '中风险', itemStyle: { color: '#E6A23C' } },
+              { value: 0, name: '高风险', itemStyle: { color: '#F56C6C' } },
+              { value: 0, name: '极高风险', itemStyle: { color: '#909399' } }
             ]
           }]
         })
@@ -309,7 +308,7 @@ export default {
           yAxis: { type: 'value' },
           series: [{
             type: 'bar',
-            data: [145, 132, 118, 98, 87, 128],
+            data: data?.category_counts || [0, 0, 0, 0, 0, 0],
             itemStyle: { color: '#409EFF' }
           }]
         })
@@ -400,6 +399,7 @@ export default {
 .quick-actions .el-button {
   width: 100%;
   margin-bottom: 10px;
+  margin-left: 0;
 }
 
 .system-info-card {

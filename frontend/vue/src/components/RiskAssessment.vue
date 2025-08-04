@@ -141,7 +141,7 @@ export default {
         assessmentResult.value = response.data.assessment_result
       } catch (error) {
         console.error('风险评估失败:', error)
-        const errorMsg = error.response?.data?.message || error.message || '请求失败'
+        const errorMsg = error.response?.data?.detail || error.message || '请求失败'
         ElMessage.error(`风险评估失败: ${errorMsg}`)
       } finally {
         loading.value = false

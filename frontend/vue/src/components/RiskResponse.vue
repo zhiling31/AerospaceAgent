@@ -70,8 +70,8 @@ export default {
         recommendations.value = response.data.recommendations || []
       } catch (error) {
         console.error('获取风险应对建议失败:', error)
-        const errorMsg = error.response?.data?.message || error.message || '请求失败'
-        ElMessage.error(`获取建议失败: ${errorMsg}`)
+        const errorMsg = error.response?.data?.detail || error.message || '请求失败'
+        ElMessage.error(`获取风险应对建议失败: ${errorMsg}`)
       } finally {
         loading.value = false
       }
